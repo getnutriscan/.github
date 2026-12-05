@@ -9,4 +9,3 @@ NutriScan helps people record meals and see them alongside glucose context. Phot
 - [Visit NutriScan](https://getnutriscan.com)
 - [Get support](https://github.com/getnutriscan/nutriscan-support)
 - [Read our privacy information](https://github.com/getnutriscan/nutriscan-privacy)
-- [Explore the website repository](https://github.com/getnutriscan/nutriscan-landing)
